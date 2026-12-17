@@ -1,70 +1,78 @@
-# 💫 About Me:
+# 👋 Hi, I'm Vamsi Krishna Vadlamudi
 
-Hi, I'm **Vamsi Krishna Vadlamudi**, a Computer Science graduate from **RVR & JC College of Engineering, Guntur**.
+### AI Engineer | Full Stack Developer | Data Engineer
 
-I enjoy building AI-powered applications, full-stack web applications, and data-driven solutions. My interests include **Artificial Intelligence, Generative AI, Machine Learning, Full Stack Development and Data Engineering**.
+I'm a Computer Science graduate from **RVR & JC College of Engineering, Guntur**, passionate about building intelligent applications, AI-powered systems, and scalable data-driven solutions.
 
-I have built production-ready applications using **React.js, Node.js, Express.js, MongoDB, Python and SQL**. I also have hands-on experience integrating **Google Gemini API**, implementing **Retrieval-Augmented Generation (RAG)** pipelines, and automating workflows using **n8n**.
+I enjoy working at the intersection of **Artificial Intelligence, Generative AI, Full Stack Development, and Data Engineering**.
 
-One of my major projects is **Campus Connections**, an AI-powered placement experience sharing platform for students that includes AI career guidance, knowledge management, and automation features.
+- 💻 Building full-stack applications using React, TypeScript, Node.js and Python.
+- 🤖 Developing AI applications using Google Gemini, LangChain, RAG and AI Agents.
+- 🧠 Experienced in Machine Learning, Deep Learning and Explainable AI.
+- 🔄 Building automated workflows and intelligent agents using n8n.
+- 🗄️ Working with SQL, PostgreSQL, MySQL, Supabase and data pipelines.
+- 📊 Interested in data analytics, ETL workflows and scalable data architectures.
 
-Previously, I developed an **Explainable AI model for Battery State of Health (SOH) Prediction** using a CNN-LSTM architecture with **SHAP** and **LIME** for model interpretability.
+### 🚀 Featured Projects
 
-I also have experience in **Power BI**, SQL, Data Engineering, DevOps tools, and cloud deployment, and I'm continuously learning modern software engineering practices.
+- **MediAI** – AI-powered hospital patient experience and operations platform with role-based AI assistants, RAG and live database integration.
+- **Campus Connections** – AI-powered placement experience sharing platform with career guidance and knowledge management.
+- **Advanced RAG System** – Retrieval-Augmented Generation API with document ingestion, vector search and hybrid retrieval.
+- **Explainable AI for Battery SOH Prediction** – CNN-LSTM-based battery health prediction using SHAP and LIME.
+- **Rent Collection & Reminder Agent** – AI-powered workflow automation for rent collection and reminders.
 
-I'm currently looking for opportunities as a **Software Engineer, Full Stack Developer, AI Engineer, or Data Engineer**.
+### 💻 Tech Stack
 
----
+**Programming Languages**
 
-# 💻 Tech Stack:
-
-### Programming Languages
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-### Frontend
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 
-### Backend
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
+**Backend Development**
 
-### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge)
 
-### Artificial Intelligence & Machine Learning
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+**Databases & Data Engineering**
 
-### Data Analytics
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![ETL](https://img.shields.io/badge/ETL_Data_Pipelines-336791?style=for-the-badge)
+![Medallion Architecture](https://img.shields.io/badge/Medallion_Architecture-7952B3?style=for-the-badge)
+
+**AI, Machine Learning & Generative AI**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
+![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=for-the-badge)
+
+**AI APIs & Workflow Automation**
+
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+**Data Analytics**
+
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
 
-### Cloud 
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+**Tools & Version Control**
 
-### Version Control
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-### Workflow Automation
-- n8n
-- Google Gemini API
-- Retrieval-Augmented Generation (RAG)
-- Prompt Engineering
-
----
-
-# 📊 GitHub Stats
+### 📊 GitHub Statistics
 
 ![](https://github-readme-stats.vercel.app/api?username=VamsiKrishna-9&theme=tokyonight&hide_border=true&show_icons=true)
 
@@ -73,5 +81,10 @@ I'm currently looking for opportunities as a **Software Engineer, Full Stack Dev
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=VamsiKrishna-9&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
+
+### 🤝 Let's Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VamsiKrishna-9)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vamsi-krishna-vadlamudi-b1baa6263)
 
 ![](https://visitcount.itsvg.in/api?id=VamsiKrishna-9&icon=5&color=12)
